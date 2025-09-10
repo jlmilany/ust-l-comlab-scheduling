@@ -1,0 +1,7 @@
+{
+    "name": "johnlloyd/ustl-comlab1",
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.0",
+        "smalot/pdfparser": "^2.12"
+    }
+}
